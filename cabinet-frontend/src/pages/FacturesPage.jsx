@@ -1,6 +1,4 @@
-// Page des factures = la page générique (ListePage)
-// + un bouton "Imprimer" qui utilise la route /factures/{id}/impression de Laravel
-//   pour afficher un aperçu de la facture, prêt à imprimer.
+
 import { useState } from "react";
 import ListePage from "./ListePage";
 import api from "../api";
@@ -14,6 +12,7 @@ export default function FacturesPage() {
   async function ouvrirApercu(ligne) {
     try {
       const reponse = await api.get("/factures/" + ligne.idFacture + "/impression");
+      
       setImpression(reponse.data);
       window.scrollTo(0, 0);
     } catch (err) {

@@ -41,7 +41,9 @@ h3 {
 .gris {
   color: var(--gris);
 }
-
+.grise{
+  color: var(--blanc);
+}
 .petit {
   font-size: 0.8rem;
 }
@@ -564,20 +566,32 @@ input:disabled {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px;
+  padding: 20px;
+  background-image:url("src/assets/fond.png");
+  background-repeat:no-repeat ;
+  
+  background-attachment: fixed;
+  background-size:100%;
+  margin: 0;
+  font-size: 20px;
+  color: white;
 }
 
 .login {
   width: 100%;
-  max-width: 380px;
+  max-width: 500px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 10px;
   margin-bottom: 0;
+  height: 500px;
+background-color: #247b15;
+  opacity:0.8 0.5;
+  
 }
 
 .login .btn {
-  margin-top: 12px;
+  margin-top: 15px;
 }
 
 /* ----- Mobile ----- */

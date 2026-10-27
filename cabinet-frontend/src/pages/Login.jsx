@@ -31,7 +31,7 @@ export default function Login() {
     <div className="login-fond">
       <form className="carte login" onSubmit={envoyer}>
         <h1>Connexion</h1>
-        <p className="gris">Accédez à votre espace de travail.</p>
+        <p className="grise">Accédez à votre espace de travail.</p>
 
         {erreur && <div className="erreur">{erreur}</div>}
 
