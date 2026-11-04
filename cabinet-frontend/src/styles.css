@@ -1,9 +1,9 @@
-/* Design inspiré de la maquette : fond gris-bleu clair, cartes blanches, accents bleus */
+
 :root {
   --fond: #f2f5fa;
   --blanc: #ffffff;
   --bleu: #2f6fe4;
-  --bleu-clair: #e4edfc;
+  --bleu-clair: #d1e0fbff;
   --texte: #1f2a3d;
   --gris: #6b7a90;
   --bordure: #e3e9f2;
@@ -18,7 +18,7 @@
 body {
   margin: 0;
   font-family: Inter, "Segoe UI", system-ui, sans-serif;
-  background: var(--fond);
+  background: var(--bleu-clair);
   color: var(--texte);
 }
 
@@ -575,6 +575,7 @@ input:disabled {
   margin: 0;
   font-size: 20px;
   color: white;
+ opacity:1.8 var(--gris);
 }
 
 .login {
