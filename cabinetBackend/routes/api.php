@@ -54,11 +54,16 @@ Route::middleware('auth:sanctum')->group(function () {
     });
 
     // 3) ADMINISTRATEUR + SECRÉTAIRE : accueil et gestion administrative
+
     Route::middleware('role:administrateur,secretaire')->group(function () {
         Route::apiResource('patients', PatientController::class)->except(['index', 'show']);
+
         Route::apiResource('rendez-vous', RendezVousController::class)->except(['index', 'show']);
+
         Route::apiResource('medicaments', MedicamentController::class)->except(['index', 'show']);
+
         Route::apiResource('factures', FactureController::class);
+
         Route::get('factures/{id}/impression', [FactureController::class, 'impression']);
         Route::apiResource('paiements', PaiementController::class);
         Route::apiResource('stock-medicaments', StockMedicamentController::class);
@@ -66,6 +71,7 @@ Route::middleware('auth:sanctum')->group(function () {
     });
 
     // 4) ADMINISTRATEUR + MÉDECIN : consultations et soins
+
     Route::middleware('role:administrateur,medecin')->group(function () {
         Route::apiResource('consultations', ConsultationController::class)->except(['index', 'show']);
         Route::post('consultations/{id}/diagnostics', [ConsultationController::class, 'ajouterDiagnostics']);
