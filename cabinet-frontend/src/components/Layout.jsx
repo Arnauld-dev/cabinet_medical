@@ -20,7 +20,7 @@ export default function Layout() {
   return (
     <div className="app">
       <aside className="sidebar">
-        <div className="logo">Cabinet médical</div>
+        <div className="logo">Cabinet médical Gisandema</div>
         <nav>
           {menu.map((lien) => {
             const Icone = lien.icone;

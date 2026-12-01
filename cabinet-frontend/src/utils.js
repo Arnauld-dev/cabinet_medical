@@ -5,7 +5,9 @@ export const MONNAIE = "FBu";
 // Date JavaScript -> "2026-10-14"
 export function dateEnTexte(date) {
   const mois = String(date.getMonth() + 1).padStart(2, "0");
+
   const jour = String(date.getDate()).padStart(2, "0");
+  
   return date.getFullYear() + "-" + mois + "-" + jour;
 }
 
